@@ -1,7 +1,7 @@
 [project]
 name = "web-info-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Extract page titles and unique HTTP(S) links from web pages."
 readme = "README.md"
 authors = [
     { name = "LiquMouse", email = "66201472+LiquMouse@users.noreply.github.com" }
