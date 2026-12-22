@@ -79,6 +79,4 @@ def test_fetch_html_wraps_raise_for_status_error():
         "Failed to fetch https://example.com/broken: 500 Server Error"
     )
     assert exc_info.value.__cause__ is error
-    session.get.assert_called_once_with(
-        "https://example.com/broken", timeout=2.5
-    )
+    session.get.assert_called_once_with("https://example.com/broken", timeout=2.5)
